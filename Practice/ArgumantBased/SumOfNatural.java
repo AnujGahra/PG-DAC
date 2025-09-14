@@ -9,7 +9,7 @@ class SumOfNatural {
 
         int n = Integer.parseInt(args[0]);
         float sum = (n * (n + 1))/ 2;
-        System.out.println("The Sum of Natural number is " + sum);
+        System.out.println("The Sum of " + n + " Natural number is " + sum);
 
 	}
 }
